@@ -53,3 +53,11 @@ article {
 section + section { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .skip-link { position: absolute; inset-inline-start: 1rem; top: -10rem; padding: .7rem; background: var(--surface); }
 .skip-link:focus { top: 1rem; }
+
+body { font-size: 1rem; }
+li + li { margin-top: .45rem; }
+ul, ol { padding-inline-start: 1.5rem; }
+section > ul:first-of-type, section > ol:first-of-type { margin-top: .6rem; }
+footer { padding-block: 1.5rem; color: var(--muted); }
+main:focus { outline: none; }
+@media (forced-colors: active) { article, nav a, nav [aria-current] { border-color: CanvasText; } }
